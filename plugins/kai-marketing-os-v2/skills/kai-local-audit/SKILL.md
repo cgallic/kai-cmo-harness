@@ -78,7 +78,7 @@ Load the Revenue Lens section of `harness/references/audit-data-provenance.md` w
 
 **Output:** `workspace/local-audit/<slug>/` — `config.json`, `audit-data.json`, `kai-data.json`, `_data-sources.md`, `_data-gaps.md`, `raw/` (API responses, direct-check artifacts, screenshots, shipping quotes), `local-audit/` (per-pull summaries), `report.html`, and `<lang>/report.html` when translated.
 
-**Typical cost:** about $8 of DataForSEO credit for two markets with crawl, reviews and AI answers; re-runs of cached pulls are free.
+**Typical cost:** about $8 of DataForSEO credit for two markets with crawl, reviews and AI answers, billed by DataForSEO to your own account (Kai itself is free and takes no fee or cut); re-runs of cached pulls are free.
 
 ## Escalate when
 

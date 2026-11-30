@@ -19,7 +19,7 @@ Resolve the link and read the business's own site. Restate the business model in
 
 ## 2. Located data (DataForSEO)
 
-Collector: `python -m scripts.local_audit.pulls <command> --config <cfg.json> --out workspace/local-audit/<slug>`. Config template: `examples/local-audit-config.example.json`. Credentials: `DATAFORSEO_LOGIN` / `DATAFORSEO_PASSWORD`. Responses are cached per request in `<out>/raw/`, so re-runs are free and the cache is the evidence archive. A full run (two markets, crawl, reviews, AI) cost about $8 in September 2026.
+Collector: `python -m scripts.local_audit.pulls <command> --config <cfg.json> --out workspace/local-audit/<slug>`. Config template: `examples/local-audit-config.example.json`. Credentials: `DATAFORSEO_LOGIN` / `DATAFORSEO_PASSWORD`. Responses are cached per request in `<out>/raw/`, so re-runs are free and the cache is the evidence archive. A full run (two markets, crawl, reviews, AI) cost about $8 of DataForSEO credit in September 2026, paid to DataForSEO from the user's own account; Kai charges nothing.
 
 | Command | Endpoint(s) | What it answers | Gotchas |
 |---|---|---|---|
