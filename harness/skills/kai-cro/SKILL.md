@@ -83,7 +83,7 @@ If source evidence, checkout access, pricing, or ad visibility is missing, list 
 - Headline — does it state the outcome, not the product?
 - Specificity — numbers, examples, named results?
 - Objection handling — are the top 3 concerns addressed?
-- CTA copy — action verb + outcome ("Start saving time" not "Submit")
+- CTA copy — a verb and the immediate target (“View plans” for a pricing link)
 - Proof — is every claim supported?
 
 **Layer 6: Lead Capture Method** (often overlooked — massive impact for service businesses)
@@ -106,6 +106,20 @@ Run repeatable CRO checks before subjective recommendations:
 - Separate observed facts from hypotheses. Example: "CTA hidden below first mobile viewport" is observed; "visitors do not trust the offer" is a hypothesis unless backed by research or user data.
 - Use `missing_data` for unavailable conversion rate, traffic mix, heatmaps, recordings, checkout access, A/B test history, or analytics events.
 - Do not include unsourced conversion rates, revenue impact, uplift percentages, or benchmark claims in the score or fix table.
+
+## What does the click do?
+
+For interface copy, trace the control to its destination, handler and resulting state. A screenshot establishes wording alone. Flag unknown behavior in the review and withhold unsupported claims.
+
+Put the benefit in the surrounding copy. Name the immediate action and target on the control. Hide the body and read the title, values and buttons. Restore only details that change a decision, beside the choice and before commitment. Preserve required disclosures, accessible names, localization variables and plural forms.
+
+Adapted from [Better Microcopy](https://github.com/rileycx/better-microcopy) (0BSD).
+
+- Check affected accounts or counts, permissions, charges today and at renewal, deadlines, cancellation effects and recovery where relevant. Cut instructions that repeat visible controls.
+- Distinguish empty, pending, failed and completed states. On failure, say what failed, what was saved if known and which recovery action exists. A queued message cannot be labeled delivered.
+- For each mismatch, record the current text, likely expectation, observed behavior and evidence, replacement and verification step. Separate broken functionality from copy defects. Measure completed outcomes per eligible visitor alongside errors and reversals. A click alone cannot establish improvement.
+
+**Example.** If a plan card opens a comparison, use “Compare plans”. If a later button submits a registration for review, use “Submit registration”. Show “Registration submitted” only after acceptance for review. Reserve “Active” for confirmed activation.
 
 ## Phase 3: Scoring
 

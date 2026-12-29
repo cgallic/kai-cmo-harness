@@ -31,7 +31,7 @@ Attribution is required. A page replacing an existing page needs a control or ho
 - **One CTA destination** across the whole page. Wording may vary per section; the destination may not.
 - **Phone Capture Fit Rule.** Evaluate phone-based lead capture whenever the business appears phone-led. For service businesses (legal, medical, home services, contractors), phone calls convert far better than form fills, and the primary CTA should be "Call Now — Free Consultation" with a large, clickable, tracked number that is answered 24/7 (staff, an answering service, or an AI receptionist), qualifies the caller, and books appointments. Compare alternatives, and do not lead with it when phone demand is low, the workflow is self-serve by design, or compliance is unresolved.
 - **Copy rules, all sections:** no banned words · no AI slop ("In today's rapidly evolving…") · sentences under 20 words · bold the benefit, not the feature name · one CTA per section.
-- **Hero rules:** headline 6-12 words stating the outcome, not the product · subhead 15-25 words qualifying the audience and expanding the promise · CTA is an action verb plus an outcome ("Start closing leads", not "Sign up") · above the fold holds headline, subhead, CTA, one visual, nothing else.
+- **Hero rules:** headline 6-12 words stating the outcome, not the product · subhead 15-25 words qualifying the audience and expanding the promise · CTA is a verb and the immediate target (“View plans” for a pricing link) · above the fold holds headline, subhead, CTA, one visual and any terms needed to decide.
 - **Perception layering:** perception layer in the first two sections, context layer through the middle, permission layer in the closing sections.
 - Validate against both checklists before handoff: `knowledge/checklists/landing-page-messaging-checklist.md` and `knowledge/checklists/perception-engineering-checklist.md`.
 - Quantitative claims — conversion lifts, customer counts, funded amounts, review counts — follow the Kai Data Provenance Rule: collector-sourced or absent. See `harness/references/audit-data-provenance.md`.
@@ -39,6 +39,20 @@ Attribution is required. A page replacing an existing page needs a control or ho
 - **Read `MARKETING.md` from the project root before asking the user anything.** If it does not exist, build it from the codebase — README, manifests, landing pages, route files, analytics and email config — and confirm the draft. Do not open with discovery questions the repo can answer.
 
 **Know these before writing** (from `MARKETING.md` first; ask only for what it cannot answer): traffic source and the awareness level it implies (cold ads / warm content / hot referral) · the conversion action (signup, demo, purchase, waitlist, phone call) · rewrite or net-new · what proof actually exists (testimonials, case studies, metrics, logos) · whether the business takes phone calls.
+
+## What does the click do?
+
+For interface copy, trace the control to its destination, handler and resulting state. A screenshot establishes wording alone. Flag unknown behavior in the review and withhold unsupported claims.
+
+Put the benefit in the surrounding copy. Name the immediate action and target on the control. Hide the body and read the title, values and buttons. Restore only details that change a decision, beside the choice and before commitment. Preserve required disclosures, accessible names, localization variables and plural forms.
+
+Adapted from [Better Microcopy](https://github.com/rileycx/better-microcopy) (0BSD).
+
+- Check affected accounts or counts, permissions, charges today and at renewal, deadlines, cancellation effects and recovery where relevant. Cut instructions that repeat visible controls.
+- Distinguish empty, pending, failed and completed states. On failure, say what failed, what was saved if known and which recovery action exists. A queued message cannot be labeled delivered.
+- Follow the path from traffic promise to landing page, form and confirmation. Give one label per action in screen order, with necessary terms beside it. Check long values, small screens and zero, one and many items. Leave accurate labels alone.
+
+**Example.** If a plan card opens a comparison, use “Compare plans”. If a later button submits a registration for review, use “Submit registration”. Show “Registration submitted” only after acceptance for review. Reserve “Active” for confirmed activation.
 
 ## Context
 
