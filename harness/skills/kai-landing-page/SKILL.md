@@ -83,9 +83,9 @@ Write each section following perception engineering layers:
 ### Hero Rules
 - Headline: 6-12 words. State the outcome, not the product.
 - Subhead: 15-25 words. Qualify the audience and expand the promise.
-- CTA: Action-oriented verb + outcome ("Start closing leads" not "Sign up")
+- CTA: a verb and the immediate target (“View plans” for a pricing link)
 - **Phone CTA (service businesses):** "Call Now — Free Consultation" with a tracked, answered number. Display phone number large and clickable. Whoever answers (staff, an answering service, or an AI receptionist) should cover 24/7, qualify the caller, and book appointments.
-- Above the fold: headline, subhead, CTA, one visual. Nothing else.
+- Above the fold: headline, subhead, CTA, one visual and any terms needed to decide.
 
 ### Copy Rules (all sections)
 - No banned words (leverage, utilize, synergy, etc.)
@@ -99,6 +99,20 @@ Write each section following perception engineering layers:
 - **Perception layer**: First 2 sections. Destabilize what they think they know.
 - **Context layer**: Middle sections. Shift the frame so your solution feels inevitable.
 - **Permission layer**: Final sections. Remove every reason NOT to act.
+
+## What does the click do?
+
+For interface copy, trace the control to its destination, handler and resulting state. A screenshot establishes wording alone. Flag unknown behavior in the review and withhold unsupported claims.
+
+Put the benefit in the surrounding copy. Name the immediate action and target on the control. Hide the body and read the title, values and buttons. Restore only details that change a decision, beside the choice and before commitment. Preserve required disclosures, accessible names, localization variables and plural forms.
+
+Adapted from [Better Microcopy](https://github.com/rileycx/better-microcopy) (0BSD).
+
+- Check affected accounts or counts, permissions, charges today and at renewal, deadlines, cancellation effects and recovery where relevant. Cut instructions that repeat visible controls.
+- Distinguish empty, pending, failed and completed states. On failure, say what failed, what was saved if known and which recovery action exists. A queued message cannot be labeled delivered.
+- Follow the path from traffic promise to landing page, form and confirmation. Give one label per action in screen order, with necessary terms beside it. Check long values, small screens and zero, one and many items. Leave accurate labels alone.
+
+**Example.** If a plan card opens a comparison, use “Compare plans”. If a later button submits a registration for review, use “Submit registration”. Show “Registration submitted” only after acceptance for review. Reserve “Active” for confirmed activation.
 
 ## Phase 4: Quality Gates
 

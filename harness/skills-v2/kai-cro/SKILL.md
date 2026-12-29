@@ -46,6 +46,20 @@ Missing source evidence, checkout access, pricing, or ad visibility goes in the 
 
 **Know these before auditing** (read `MARKETING.md` from the project root first; ask only for what it does not answer): the URL or flow in scope, the current conversion rate if known, the conversion goal, the traffic source (it sets the awareness level the copy must meet), and any friction the user has already identified.
 
+## What does the click do?
+
+For interface copy, trace the control to its destination, handler and resulting state. A screenshot establishes wording alone. Flag unknown behavior in the review and withhold unsupported claims.
+
+Put the benefit in the surrounding copy. Name the immediate action and target on the control. Hide the body and read the title, values and buttons. Restore only details that change a decision, beside the choice and before commitment. Preserve required disclosures, accessible names, localization variables and plural forms.
+
+Adapted from [Better Microcopy](https://github.com/rileycx/better-microcopy) (0BSD).
+
+- Check affected accounts or counts, permissions, charges today and at renewal, deadlines, cancellation effects and recovery where relevant. Cut instructions that repeat visible controls.
+- Distinguish empty, pending, failed and completed states. On failure, say what failed, what was saved if known and which recovery action exists. A queued message cannot be labeled delivered.
+- For each mismatch, record the current text, likely expectation, observed behavior and evidence, replacement and verification step. Separate broken functionality from copy defects. Measure completed outcomes per eligible visitor alongside errors and reversals. A click alone cannot establish improvement.
+
+**Example.** If a plan card opens a comparison, use “Compare plans”. If a later button submits a registration for review, use “Submit registration”. Show “Registration submitted” only after acceptance for review. Reserve “Active” for confirmed activation.
+
 ## Context
 
 | Need | Load |
@@ -67,7 +81,7 @@ Missing source evidence, checkout access, pricing, or ad visibility goes in the 
 | 2 · Traffic & audience quality | /10 | Message-market match, ad→page scent trail, awareness-level match (cold traffic needs more education than warm) |
 | 3 · Offer & pricing | /10 | Offer clear in 5 seconds, value vs price, risk reversal, urgency; for ecommerce/subscription — sourced competitor mechanics, the offer/pricing matrix, and subscription defaults, one-time anchors, bonus stacks, retention hooks, upsells and risk reversal each separated from visual taste |
 | 4 · Design & layout | /10 | Visual hierarchy toward the CTA, CTA visibility and contrast, above-the-fold selling vs describing, social proof placement, form length, distractions |
-| 5 · Copy & messaging | /10 | Headline states the outcome not the product, specificity (numbers, examples, named results), top 3 objections handled, CTA copy is action verb + outcome ("Start saving time", not "Submit"), every claim supported |
+| 5 · Copy & messaging | /10 | Headline states the outcome not the product, specificity (numbers, examples, named results), top 3 objections handled, CTA copy is a verb and the immediate target (“View plans” for a pricing link), every claim supported |
 | 6 · Lead capture method | — | Are calls being received? Do they go to voicemail during business hours or after hours? Phone vs form capture for this business type |
 
 Layer 5 moves the number most per hour spent. Layer 1 invalidates every finding above it when it fails.
